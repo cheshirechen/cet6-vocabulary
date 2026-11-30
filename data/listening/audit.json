@@ -1,0 +1,344 @@
+{
+  "source_commit": "18765366049d446df897d373f303677ba40c96fd",
+  "set_count": 37,
+  "question_count": 925,
+  "exact_duplicate_sets": 0,
+  "duplicate_sections": [],
+  "near_duplicate_sections": [],
+  "near_duplicate_method": "5-token shingle Jaccard >= 0.85, body only",
+  "sets": [
+    {
+      "id": "2017-12-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 26,
+      "ignored_lines": 0,
+      "tokens": 2527,
+      "sha256_normalized": "3d99dba7c89804afedddd4bb72b6eef0d01e3f007904ae9c51fad3e48907bf70"
+    },
+    {
+      "id": "2017-12-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 51,
+      "ignored_lines": 0,
+      "tokens": 2602,
+      "sha256_normalized": "81f025d1be3d1eec6fe851f731390efbc3a23bb85118fad6bac6fd7ed456fe53"
+    },
+    {
+      "id": "2017-6-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 50,
+      "ignored_lines": 0,
+      "tokens": 2584,
+      "sha256_normalized": "b1f5c5a1ff017fc6507d8de18f2797713232bf9119a8535dd0256cdeae1f5702"
+    },
+    {
+      "id": "2017-6-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 43,
+      "ignored_lines": 0,
+      "tokens": 2433,
+      "sha256_normalized": "6bcee5f6b6ee7f87e6212cf2c65eabb018833fcf74fe3357534a67ad8fa9ac14"
+    },
+    {
+      "id": "2018-12-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 23,
+      "ignored_lines": 0,
+      "tokens": 2510,
+      "sha256_normalized": "9a75908f6dbff585efc2348ef6b625a5387ad050c8722a9b3c2a1d97acedd3b2"
+    },
+    {
+      "id": "2018-12-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 23,
+      "ignored_lines": 0,
+      "tokens": 2504,
+      "sha256_normalized": "f76dc0c1ce8a6f534fc088c8b26d2fa77b156aa9c024eb084dfa583c02afb861"
+    },
+    {
+      "id": "2018-6-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 32,
+      "ignored_lines": 0,
+      "tokens": 2589,
+      "sha256_normalized": "11514bec364dda1d4ae61402db5fe8cff69335648acf7d63846d17d5bea64dfa"
+    },
+    {
+      "id": "2018-6-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 29,
+      "ignored_lines": 0,
+      "tokens": 2474,
+      "sha256_normalized": "68f2c61b9882113d3c83278567891ee67146906637f81250be79893d8fdb67fc"
+    },
+    {
+      "id": "2019-12-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 36,
+      "ignored_lines": 0,
+      "tokens": 2559,
+      "sha256_normalized": "bdb1ca03d55617d46f90cc317f3f9c13216338b39db5a3ac48124aef44c8d05a"
+    },
+    {
+      "id": "2019-12-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 34,
+      "ignored_lines": 0,
+      "tokens": 2555,
+      "sha256_normalized": "3a1607b836fb50023ba454452b0a9174b1dede78ab38d01b6249cccbd141df9c"
+    },
+    {
+      "id": "2019-6-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 41,
+      "ignored_lines": 0,
+      "tokens": 2603,
+      "sha256_normalized": "c540ff6d94e451f742e939f600edcc2a9faed48b69085eaee6f1ec9fdc7d120e"
+    },
+    {
+      "id": "2019-6-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 44,
+      "ignored_lines": 0,
+      "tokens": 2217,
+      "sha256_normalized": "458975413475e42f653c3264f2dbe17e797dea72405c384eeeaeb1bce47ae166"
+    },
+    {
+      "id": "2020-12-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 32,
+      "ignored_lines": 0,
+      "tokens": 2579,
+      "sha256_normalized": "c0fd1de4ff7459dd37af2c5614a751fbe85d23136c5418837539dfaf41147ee9"
+    },
+    {
+      "id": "2020-12-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 32,
+      "ignored_lines": 0,
+      "tokens": 2637,
+      "sha256_normalized": "62f08b41e30ce99137b9978af8d0cfcb7d4f8d66f507eefb21a7d8a1a754d984"
+    },
+    {
+      "id": "2020-7-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 40,
+      "ignored_lines": 0,
+      "tokens": 2570,
+      "sha256_normalized": "2e40df7a6c81eb2576fbad0df2740b6672aec3e2c8534c136ff6b1529e7fceaf"
+    },
+    {
+      "id": "2020-9-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 39,
+      "ignored_lines": 0,
+      "tokens": 2575,
+      "sha256_normalized": "93e2a069fd62d62a0ca5cd9b442f038f35064c62c4d72475c5fe3cd8d085bdaf"
+    },
+    {
+      "id": "2021-12-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 46,
+      "ignored_lines": 0,
+      "tokens": 2628,
+      "sha256_normalized": "2d6e49149bb8c4eebae9e826a8024358dd1ed6745b69c1e9d2602795383829bc"
+    },
+    {
+      "id": "2021-12-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 45,
+      "ignored_lines": 0,
+      "tokens": 2606,
+      "sha256_normalized": "fc6acfee47507811cc0262679f71aee8c335f4125688971f701b1997de105659"
+    },
+    {
+      "id": "2021-6-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 51,
+      "ignored_lines": 0,
+      "tokens": 2621,
+      "sha256_normalized": "4919ecb5a7915891edf74c193e52e86abf6e12515d7a8eee9d6a2677d3859ee3"
+    },
+    {
+      "id": "2021-6-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 35,
+      "ignored_lines": 0,
+      "tokens": 2588,
+      "sha256_normalized": "fc1658dcedcd13cb053dd9e2a604c48acb4acac7dbccaf6ab2e27175807d3dde"
+    },
+    {
+      "id": "2022-12-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 39,
+      "ignored_lines": 0,
+      "tokens": 2614,
+      "sha256_normalized": "6a22b9ea8527e75ddd80f96912294b5dae88159d7a5f8e785d2e3583386201aa"
+    },
+    {
+      "id": "2022-12-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 45,
+      "ignored_lines": 0,
+      "tokens": 2596,
+      "sha256_normalized": "1fbe02c147161b898c68f42f339a016d50dc16ab150b0cffe862fbb87745f2b2"
+    },
+    {
+      "id": "2022-6-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 42,
+      "ignored_lines": 0,
+      "tokens": 2535,
+      "sha256_normalized": "fe3bb941fec275be61c557e1a47b8fc12f2dff49cdb8975f48cc9bf47ef55e54"
+    },
+    {
+      "id": "2022-9-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 44,
+      "ignored_lines": 0,
+      "tokens": 2524,
+      "sha256_normalized": "442b2f081f293f4ebac177781b379a58cf73c0decdbb22400c24b897a096ac87"
+    },
+    {
+      "id": "2023-12-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 57,
+      "ignored_lines": 0,
+      "tokens": 2626,
+      "sha256_normalized": "297bb8640794fe3a3b564ef3bf6b5a99a3963ef4726a1748475a227ebc055548"
+    },
+    {
+      "id": "2023-12-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 44,
+      "ignored_lines": 0,
+      "tokens": 2345,
+      "sha256_normalized": "9e9e9de37f19b635d14149dc34b8170057b5def3f1067038cdc405129526fc93"
+    },
+    {
+      "id": "2023-3-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 39,
+      "ignored_lines": 0,
+      "tokens": 2582,
+      "sha256_normalized": "3cbfb968a583e4fa71d50333e0930cce300c88db5342f6a0c0b3c6f9d5cd8d81"
+    },
+    {
+      "id": "2023-6-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 48,
+      "ignored_lines": 0,
+      "tokens": 2619,
+      "sha256_normalized": "7c74e4aa0fc22ef615a22e302ff850cccba09bc96355bc8f2e85a8a5e3fc55c2"
+    },
+    {
+      "id": "2023-6-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 60,
+      "ignored_lines": 0,
+      "tokens": 2575,
+      "sha256_normalized": "0cbce264a8c8bf338cefc876393e28ea96c7659b0162ede5ffded591760bb696"
+    },
+    {
+      "id": "2024-12-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 42,
+      "ignored_lines": 0,
+      "tokens": 2397,
+      "sha256_normalized": "d1053f0fef6ee38694284d7f42fac6c4e929a1d5b2824a3dc9c0a6033bb8110d"
+    },
+    {
+      "id": "2024-12-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 46,
+      "ignored_lines": 0,
+      "tokens": 2591,
+      "sha256_normalized": "000bfd243a35f105ca2a65d2cc1915fcbf17b05d81f1c2348e8c59ba178d6a3d"
+    },
+    {
+      "id": "2024-6-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 39,
+      "ignored_lines": 0,
+      "tokens": 2575,
+      "sha256_normalized": "7377747f83f9cd335752b63b87bf359e9f5d09d4b120ff430071cd2a7c152cf8"
+    },
+    {
+      "id": "2024-6-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 43,
+      "ignored_lines": 0,
+      "tokens": 2609,
+      "sha256_normalized": "c4785a57852e6dd61d9d974e9d960eb1a3cd87731a6928835a3548d7577c1403"
+    },
+    {
+      "id": "2025-12-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 40,
+      "ignored_lines": 0,
+      "tokens": 2664,
+      "sha256_normalized": "7642555a844dbf6db431946ae0c49b2167f2807143cf547c4c6cfba91e618645"
+    },
+    {
+      "id": "2025-12-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 56,
+      "ignored_lines": 0,
+      "tokens": 2644,
+      "sha256_normalized": "96661814a18138d46aaf67771ba7445dcb20210445aa62eaf0e65dc5a3630724"
+    },
+    {
+      "id": "2025-6-1",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 41,
+      "ignored_lines": 0,
+      "tokens": 2169,
+      "sha256_normalized": "94415a6848db7e8d0b6c255570cc4f87345bacc0a8229faaa934e103d96fe834"
+    },
+    {
+      "id": "2025-6-2",
+      "sections": 7,
+      "questions": 25,
+      "body_lines": 40,
+      "ignored_lines": 0,
+      "tokens": 2635,
+      "sha256_normalized": "9c6f5953fdefd24ea423ba001ba80510308a85a047555178f6af1689d1876afc"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "glosses": [
+    {
+      "repository": "KyleBing/english-vocabulary",
+      "path": "1 初中-乱序.txt",
+      "blob_sha": "21f5b816b88b46572160a490d15956df7e73f6f5",
+      "source_id": 1
+    },
+    {
+      "repository": "KyleBing/english-vocabulary",
+      "path": "2 高中-乱序.txt",
+      "blob_sha": "a93b7f6edfd419d4575d878760b78a0a6931cf0e",
+      "source_id": 2
+    },
+    {
+      "repository": "KyleBing/english-vocabulary",
+      "path": "3 四级-乱序.txt",
+      "blob_sha": "582c021ead732e48f0428991a58c9eff72380ccf",
+      "source_id": 3
+    },
+    {
+      "repository": "KyleBing/english-vocabulary",
+      "path": "4 六级-乱序.txt",
+      "blob_sha": "a360db46d090d0fee559be451871e42dd0e16bcd",
+      "source_id": 4
+    },
+    {
+      "repository": "KyleBing/english-vocabulary",
+      "path": "5 考研-乱序.txt",
+      "blob_sha": "c8de8bff8d241667bf76e320d757d7c2fb2a83c8",
+      "source_id": 5
+    }
+  ],
+  "pronunciation": [
+    {
+      "repository": "mahavivo/english-wordlists",
+      "path": "TOEFL.txt",
+      "blob_sha": "cf0a73d180a7d20403ab8660d435af2fbb1c3f3a"
+    },
+    {
+      "repository": "mahavivo/english-wordlists",
+      "path": "CET6_edited.txt",
+      "blob_sha": "b2031911c6edefbf2ce901cab287c9ea3ef63135"
+    },
+    {
+      "repository": "mahavivo/english-wordlists",
+      "path": "CET4_edited.txt",
+      "blob_sha": "f2f9fd51d613cd90ebd925e9d666844e6d109252"
+    }
+  ],
+  "notes": "lexicon.tsv is a locally extracted subset; meanings from BSD-3-Clause word lists, reference phonetic notation from word lists; corrections in overrides.json are learning notes, not verified dictionary quotes."
+}

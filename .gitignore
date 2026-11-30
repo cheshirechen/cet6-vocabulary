@@ -1,0 +1,4 @@
+/data/listening/raw/
+__pycache__/
+*.pyc
+.cet6-browser-smoke-*.html
